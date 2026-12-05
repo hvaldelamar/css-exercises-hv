@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.impar{
+    background-color: pink;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#number2{
+    color: blue;
+    font-size: 36px;
+}
+
+.alto{
+    font-size: 24px;
+}
+
+#number4{
+    font-weight: bold;
+    background-color: green;
+}
